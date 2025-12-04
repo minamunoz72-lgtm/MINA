@@ -1,0 +1,230 @@
+/* =============== RESPONSIVE: CONTACTO =============== */
+
+/* --- MÓVILES (hasta 767px) --- */
+@media (max-width: 767px) {
+    /* Barra de navegación: mantener tamaños como en escritorio */
+    .floating-nav {
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 50px;
+        /* Mantener altura y tamaño de fuente */
+    }
+
+    .nav-container {
+        padding: 0 15px;
+        height: var(--nav-height); /* Mismo alto que en escritorio */
+    }
+
+    .nav-logo img {
+        height: 50px; /* Mismo tamaño que en escritorio */
+        border-radius: 12px;
+    }
+
+    /* Menú de navegación: ocultar en móvil, aparece en menú hamburguesa */
+    .nav-menu,
+    .nav-social {
+        display: none;
+    }
+
+    /* Botón hamburguesa */
+    .hamburger {
+        display: block;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 10px;
+        color: var(--primary-color);
+        z-index: 1002;
+    }
+
+    .hamburger i {
+        font-size: 1.6rem; /* Tamaño claro y visible */
+    }
+
+    /* Hero: ajustar para no superponer */
+    .contact-hero {
+        height: 55vh;
+        margin-top: 90px; /* Ajuste para que no quede debajo del nav */
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    /* Ajuste para menú móvil */
+    .mobile-menu {
+        padding: 90px 20px 30px; /* Más espacio arriba para el nav fijo */
+    }
+
+    /* Secciones: mantener padding */
+    .contact-info-section,
+    .contact-form-section,
+    .map-section {
+        padding: 100px 0;
+    }
+
+    /* Formulario: ajustar padding */
+    .contact-form {
+        padding: 30px;
+    }
+
+    /* Mapa: responsive */
+    .map-container iframe {
+        height: 400px;
+    }
+}
+
+/* --- TABLETS (768px - 1023px) --- */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .container {
+        max-width: 900px;
+    }
+
+    .contact-hero {
+        height: 55vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .nav-logo img {
+        height: 48px;
+    }
+}
+
+/* --- ESCRITORIO (1024px+) --- */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1140px;
+    }
+
+    .contact-hero {
+        height: 60vh;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+}
+
+/* =============== RESPONSIVE: BÚSQUEDA 100% SEGURA EN TODOS LOS DISPOSITIVOS =============== */
+
+@media (max-width: 767px) {
+    .search-box,
+    .search-box.active {
+        /* Centrado perfecto y seguro */
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) translateY(-10px);
+        
+        /* Ancho seguro: nunca toca los bordes */
+        width: 94%;
+        max-width: 420px;
+        min-width: 280px;
+        
+        /* Ajuste de posición */
+        top: 55px;
+        
+        /* Sombra y borde */
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        border-radius: 16px;
+        z-index: 1000;
+        
+        /* Asegurar que no se salga */
+        margin-left: 0;
+        margin-right: 0;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+
+    /* Asegurar que el contenedor no fuerce desbordamiento */
+    .nav-search {
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-only {
+        display: flex !important;
+    }
+
+    #searchInput {
+        font-size: 16px;
+        padding: 12px 16px;
+        margin: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .search-header {
+        padding: 12px 12px 8px 12px;
+        box-sizing: border-box;
+    }
+
+    .search-result-item {
+        font-size: 0.95rem;
+        padding: 14px 18px;
+        line-height: 1.5;
+    }
+
+    .search-result-item strong {
+        font-size: 1.05rem;
+    }
+
+    .search-result-item small {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+    .search-results {
+        max-height: 280px;
+        padding: 10px 0;
+    }
+}
+
+/* === TABLETS (768px - 1023px) === */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .search-box {
+        /* En tablets: centrado si es muy ancho */
+        left: auto;
+        right: 10px;
+        width: 380px;
+        max-width: 90vw; /* 90% del ancho de la pantalla */
+        transform: none;
+    }
+
+    .search-box.active {
+        transform: translateY(0);
+    }
+
+    #searchInput {
+        font-size: 16px;
+    }
+
+    .search-result-item {
+        font-size: 0.95rem;
+    }
+}
+
+/* === ESCRITORIO GRANDE (1024px+) === */
+@media (min-width: 1024px) {
+    .search-box {
+        width: 400px;
+        max-width: 400px;
+        right: 0;
+        left: auto;
+    }
+
+    #searchInput {
+        font-size: 16px;
+    }
+}

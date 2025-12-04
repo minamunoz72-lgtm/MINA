@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes Somos</title>
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <link rel="stylesheet" href="quienes-somos.css">
+    <link rel="shortcut icon" href="IMG/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="quienes-somos-responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+</head>
+<body>
+
+    <!-- Barra de navegación flotante, redondeada -->
+    <nav class="floating-nav" id="floatingNav">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <img src="IMG/logo_mina.webp" alt="Logo de la Empresa">
+            </div>
+
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#" class="active dropbtn">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="quienes-somos.html">Nuestra Historia</a></li>
+
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="labor-social.html" class=" labor-social">Labor Social</a></li>
+            </ul>
+
+            <!-- Redes sociales en desktop -->
+            <div class="nav-social">
+                <a href="video-full.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        <!--  Búsqueda -->
+            <div class="nav-search">
+                <button id="searchToggle" class="search-icon" aria-label="Buscar">
+                    <i class="fas fa-search"></i>
+                </button>
+                <div class="search-box" id="searchBox">
+                    <div class="search-header">
+                        <button id="searchCloseMobile" class="search-back mobile-only" aria-label="Cerrar">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <input type="text" id="searchInput" placeholder="Buscar en el sitio...">
+                        <button id="searchCloseDesktop" class="search-close desktop-only" aria-label="Cerrar">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+             <!-- BOTÓN DE ACCESIBILIDAD EN LA BARRA -->
+           <div class="nav-accessibility">
+                <button id="accessibilityToggle" class="accessibility-icon" aria-label="Herramientas de accesibilidad">
+                    <i class="fas fa-universal-access"></i>
+                </button>
+                <div class="accessibility-panel" id="accessibilityPanel">
+                    <div class="panel-header">
+                        <h4><i class="fas fa-universal-access"></i> Accesibilidad</h4>
+                        <button id="closeAccessibility" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="panel-body">
+                        <button id="increaseText" class="access-btn"><i class="fas fa-text-height"></i> Aumentar texto</button>
+                        <button id="decreaseText" class="access-btn"><i class="fas fa-text-height"></i> Disminuir texto</button>
+                        <button id="highContrast" class="access-btn"><i class="fas fa-adjust"></i> Alto contraste</button>
+                        <button id="readingMode" class="access-btn"><i class="fas fa-book"></i> Modo lectura</button>
+                        <button id="resetAccessibility" class="access-btn"><i class="fas fa-undo"></i> Restablecer</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón hamburguesa para móvil -->
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menú móvil deslizante -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+            <div class="mobile-logo">
+                <img src="IMG/logo_mina.webp" alt="Logo">
+            </div>
+            <button class="close-btn" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="mobile-dropdown active">
+                <a href="#" class="mobile-dropbtn">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu" style="display: block;">
+                    <li><a href="quienes-somos.html">Nuestra Historia</a></li>
+
+
+                </ul>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="labor-social.html" class=" labor-social">Labor Social</a></li>
+        </ul>
+        <div class="mobile-social">
+            <a href="video-full.html"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Overlay para cerrar menú móvil -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Portada de la página -->
+    <section class="about-hero">
+        <div class="hero-content">
+            <h1></h1>
+            <p></p>
+        </div>
+    </section>
+
+    <!-- Sección: Nuestra Historia -->
+    <section class="about-section fade-up">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img">
+                    <img src="IMG/quienes_somos/nuestra_historia.webp" alt="nombre img">
+                </div>
+                <div class="about-content">
+                    <h2>Nuestra Historia</h2>
+                    <p>Actualmente, Agrominera Muñoz se dedica a la 
+                        extracción de oro, así como a la producción y 
+                        comercialización de gravas y arenas utilizadas en el 
+                        sector de la construcción y en diferentes proyectos productivos 
+                        de la región. Con el objetivo de operar bajo los estándares legales y 
+                        técnicos requeridos, se inició el proceso de legalización de la operación, 
+                        el cual se concretó en el 
+                        año 2011. Desde entonces, la empresa ha consolidado una actividad minera 
+                        responsable y sostenible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Misión y Visión -->
+    <section class="mission-vision fade-up">
+        <div class="container">
+            <h2 class="section-title">Misión y Visión</h2>
+            <div class="mv-grid">
+                <div class="mv-card">
+                    <h3><i class=""></i> Misión</h3>
+                    <p>Empresa dedicada a la explotación de
+                         metales preciosos y al suministro de materias 
+                         primas industriales, utilizando tecnología que 
+                         permita operar con eficiencia; trabajando en equipo 
+                         y con calidad, creando valor para sus accionistas y 
+                         oportunidades de desarrollo para sus colaboradores 
+                        y la comunidad, dentro del marco del desarrollo sostenible.</p>
+                </div>
+                <div class="mv-card">
+                    <h3><i class=""></i> Visión</h3>
+                    <p>En el año 2025 ser reconocida en el 
+                        nordeste antioqueño como una empresa 
+                        minera innovadora y rentable, líder en el 
+                        ámbito social, ambiental y sostenible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección: Valores -->
+    <section class="values-section fade-up">
+        <div class="container">
+            <h2 class="section-title">Nuestros Valores</h2>
+            <div class="values-grid">
+                <div class="value-item">
+                    <i class="fas fa-handshake"></i>
+                    <h4>Solidaridad</h4>
+                    <p>Actitud de apoyo al bien común y a 
+                        favor del desarrollo de nuestros empleados y de la comunidad.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-hands-holding"></i>
+                    <h4>Respeto</h4>
+                    <p>Por los valores sociales, la 
+                        integridad y la persona. Relaciones de  cordialidad y armonía.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fa-solid fa-users"></i>
+                    <h4>Trabajo en Equipo</h4>
+                    <p>El aporte de nuestros empleados son 
+                        fundamentales para el logro de los objetivos organizacionales.  </p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h4>Compromiso</h4>
+                    <p>Estamos comprometidos con el desarrollo y crecimiento de la empresa.</p>
+                </div>
+                <div class="value-item">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Responsabilidad con el medio ambiente</h4>
+                    <p>Trabajamos de la mano con el 
+                        medio ambiente, bajo el marco del desarrollo sostenible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="IMG/logo_mina.webp" alt="Logo" class="footer-logo-img">
+                    </div>
+                    <div class="footer-links">
+                        <p><a href="politica-privacidad.html">Política de Privacidad</a> | <a href="terminos-uso.html">Términos de Uso</a> |
+                        <p>Contacto: <a >agromineramunoz@gmail.com</a></p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="video-full.html" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">
+                <p>&copy; 2025 Agrominera Muñoz S.A.S Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+            <!--  MODAL DE ERROR -->
+    <div class="error-modal" id="mediaErrorModal" role="alertdialog" aria-labelledby="mediaErrorTitle" aria-hidden="true" style="display: none;">
+        <div class="error-modal-content">
+            <div class="error-modal-header">
+                <h3 id="mediaErrorTitle">
+                    <i class="fas fa-image"></i> Contenido no disponible
+                </h3>
+                <button id="closeMediaError" aria-label="Cerrar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="error-modal-body">
+                <p id="mediaErrorMessage">No se pudo cargar la imagen o video. Puede que no esté disponible temporalmente.</p>
+            </div>
+            <div class="error-modal-footer">
+                <button id="acceptMediaError" class="btn-accept">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+<!-- BOTÓN DEL CHATBOT -->
+    <button id="chatbotToggle" class="chatbot-toggle" aria-label="Abrir asistente">
+        <i class="fas fa-robot"></i>
+    </button>
+
+<!-- VENTANA DEL CHATBOT -->
+    <div class="chatbot-modal" id="chatbotModal" role="dialog" aria-labelledby="chatbotTitle" aria-hidden="true">
+        <div class="chatbot-header">
+            <h3 id="chatbotTitle">
+                <i class="fas fa-robot"></i> Asistente Virtual
+            </h3>
+            <button id="closeChatbot" aria-label="Cerrar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="chatbot-body-container">
+            <!-- Botones rápidos -->
+            <div class="quick-buttons">
+                <button onclick="document.getElementById('chatbotInput').value='Misión'; document.getElementById('sendChatbot').click();">Misión</button>
+                <button onclick="document.getElementById('chatbotInput').value='Vision'; document.getElementById('sendChatbot').click();">Vision</button>
+                <button onclick="document.getElementById('chatbotInput').value='Ubicacion'; document.getElementById('sendChatbot').click();">Ubicacion</button>
+                <button onclick="document.getElementById('chatbotInput').value='Contacto'; document.getElementById('sendChatbot').click();">Contacto</button>
+            </div>
+
+            <!-- Área de mensajes (aquí va todo: mensajes + escribiendo) -->
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot">¡Hola! 👋 Soy tu asistente virtual. ¿En qué puedo ayudarte?</div>
+                
+                <!--  INDICADOR DE ESCRITURA - DENTRO Y AL FINAL -->
+                <div id="typing" class="message bot typing-indicator" style="display: none;">
+                    Escribiendo...
+                </div>
+            </div>
+        </div>
+
+        <!-- Input fijo abajo -->
+        <div class="chatbot-footer">
+            <input type="text" id="chatbotInput" placeholder="Escribe tu pregunta..." aria-label="Pregunta al asistente">
+            <button id="sendChatbot" aria-label="Enviar">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animaciones.js"></script>
+</body>
+</html>

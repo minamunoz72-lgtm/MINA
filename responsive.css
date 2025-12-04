@@ -1,0 +1,176 @@
+/* =============== RESPONSIVE DESIGN =============== */
+
+/* --- MÓVILES (< 768px) --- */
+@media (max-width: 767px) {
+    .floating-nav {
+        width: 90%;
+        left: 50%;
+        transform: translateX(-50%);
+        border-radius: 50px;
+    }
+
+    .nav-container {
+        padding: 0 15px;
+    }
+
+    .nav-menu,
+    .nav-social {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .mobile-menu {
+        right: -100%;
+    }
+
+    .mobile-menu.active {
+        right: 0;
+    }
+
+    /* Carrusel en móvil */
+    .carousel {
+        margin-top: 80px !important;
+        height: 50vh;
+    }
+
+    .carousel-caption {
+        left: 20px;
+        bottom: 20px;
+        max-width: 85%;
+        padding: 15px;
+    }
+
+    .carousel-caption h2 {
+        font-size: 1.6rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+}
+
+/* Tablets y desktop */
+@media (min-width: 768px) {
+    .container {
+        max-width: 1140px;
+    }
+}
+
+/* =============== RESPONSIVE: BÚSQUEDA 100% SEGURA EN TODOS LOS DISPOSITIVOS =============== */
+
+@media (max-width: 767px) {
+    .search-box,
+    .search-box.active {
+        /* Centrado perfecto y seguro */
+        left: 50% !important;
+        right: auto !important;
+        transform: translateX(-50%) translateY(-10px);
+        
+        /* Ancho seguro: nunca toca los bordes */
+        width: 94%;
+        max-width: 420px;
+        min-width: 280px;
+        
+        /* Ajuste de posición */
+        top: 55px;
+        
+        /* Sombra y borde */
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        border-radius: 16px;
+        z-index: 1000;
+        
+        /* Asegurar que no se salga */
+        margin-left: 0;
+        margin-right: 0;
+        padding: 0 10px;
+        box-sizing: border-box;
+    }
+
+    /* Asegurar que el contenedor no fuerce desbordamiento */
+    .nav-search {
+        margin-left: 5px;
+        margin-right: 5px;
+    }
+
+    .desktop-only {
+        display: none !important;
+    }
+
+    .mobile-only {
+        display: flex !important;
+    }
+
+    #searchInput {
+        font-size: 16px;
+        padding: 12px 16px;
+        margin: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .search-header {
+        padding: 12px 12px 8px 12px;
+        box-sizing: border-box;
+    }
+
+    .search-result-item {
+        font-size: 0.95rem;
+        padding: 14px 18px;
+        line-height: 1.5;
+    }
+
+    .search-result-item strong {
+        font-size: 1.05rem;
+    }
+
+    .search-result-item small {
+        font-size: 0.85rem;
+        line-height: 1.4;
+    }
+
+    .search-results {
+        max-height: 280px;
+        padding: 10px 0;
+    }
+}
+
+/* === TABLETS (768px - 1023px) === */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .search-box {
+        /* En tablets: centrado si es muy ancho */
+        left: auto;
+        right: 10px;
+        width: 380px;
+        max-width: 90vw; /* 90% del ancho de la pantalla */
+        transform: none;
+    }
+
+    .search-box.active {
+        transform: translateY(0);
+    }
+
+    #searchInput {
+        font-size: 16px;
+    }
+
+    .search-result-item {
+        font-size: 0.95rem;
+    }
+}
+
+/* === ESCRITORIO GRANDE (1024px+) === */
+@media (min-width: 1024px) {
+    .search-box {
+        width: 400px;
+        max-width: 400px;
+        right: 0;
+        left: auto;
+    }
+
+    #searchInput {
+        font-size: 16px;
+    }
+}

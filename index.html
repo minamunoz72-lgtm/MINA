@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrominera Muñoz</title>
+    <link rel="shortcut icon" href="IMG/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styless.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+</head>
+<body>
+
+    <!-- Barra de navegación flotante con esquinas redondeadas -->
+    <nav class="floating-nav" id="floatingNav">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <img src="IMG/logo_mina.webp" alt="Logo de la Empresa">
+            </div>
+
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="quienes-somos.html">Nuestra Historia</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="labor-social.html" class=" labor-social">Labor Social</a></li>
+            </ul>
+
+            <!-- Redes sociales en desktop -->
+            <div class="nav-social">
+                <a href="video-full.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+
+        <!--  Búsqueda  -->
+            <div class="nav-search">
+                <button id="searchToggle" class="search-icon" aria-label="Buscar">
+                    <i class="fas fa-search"></i>
+                </button>
+                <div class="search-box" id="searchBox">
+                    <div class="search-header">
+                        <button id="searchCloseMobile" class="search-back mobile-only" aria-label="Cerrar">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <input type="text" id="searchInput" placeholder="Buscar en el sitio...">
+                        <button id="searchCloseDesktop" class="search-close desktop-only" aria-label="Cerrar">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+            <!-- BOTÓN DE ACCESIBILIDAD EN LA BARRA -->
+            <div class="nav-accessibility">
+                <button id="accessibilityToggle" class="accessibility-icon" aria-label="Herramientas de accesibilidad">
+                    <i class="fas fa-universal-access"></i>
+                </button>
+                <div class="accessibility-panel" id="accessibilityPanel">
+                    <div class="panel-header">
+                        <h4><i class="fas fa-universal-access"></i> Accesibilidad</h4>
+                        <button id="closeAccessibility" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="panel-body">
+                        <button id="increaseText" class="access-btn"><i class="fas fa-text-height"></i> Aumentar texto</button>
+                        <button id="decreaseText" class="access-btn"><i class="fas fa-text-height"></i> Disminuir texto</button>
+                        <button id="highContrast" class="access-btn"><i class="fas fa-adjust"></i> Alto contraste</button>
+                        <button id="readingMode" class="access-btn"><i class="fas fa-book"></i> Modo lectura</button>
+                        <button id="resetAccessibility" class="access-btn"><i class="fas fa-undo"></i> Restablecer</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón hamburguesa para móvil -->
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menú móvil deslizante -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+            <div class="mobile-logo">
+                <img src="IMG/logo_mina.webp" alt="Logo">
+            </div>
+            <button class="close-btn" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li class="mobile-dropdown">
+                <a href="#" class="mobile-dropbtn">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="quienes-somos.html">Nuestra Historia</a></li>
+                </ul>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="labor-social.html" class=" labor-social">Labor Social</a></li>
+        </ul>
+        <div class="mobile-social">
+            <a href="video-full.html"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Overlay para cerrar menú móvil -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Carrusel de imágenes -->
+    <div class="carousel" id="carousel">
+        <div class="carousel-inner" id="carouselInner">
+            <div class="carousel-item active">
+                <img src="IMG/index/01.webp" alt="IMAGEN O1">
+                <div class="carousel-caption">
+                    <h2></h2>
+                    <p></p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="IMG/index/02.webp" alt="IMAGEN 02">
+                <div class="carousel-caption">
+                    <h2></h2>
+                    <p></p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="IMG/index/03.webp" alt="IMAGEN 03">
+                <div class="carousel-caption">
+                    <h2></h2>
+                    <p></p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="IMG/index/04.webp" alt="IMAGEN 04">
+                <div class="carousel-caption">
+                    <h2></h2>
+                    <p>.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="IMG/index/05.webp" alt="IMAGEN 05">
+                <div class="carousel-caption">
+                    <h2></h2>
+                    <p>.</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control prev" id="prevBtn" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-control next" id="nextBtn" aria-label="Siguiente">&#10095;</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+
+    <!-- Sección: Sobre Nosotros -->
+    <section class="about-section fade-up">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <p> Agrominera Muñoz es una empresa con raíces en la 
+                tradición minera. Su fundador, con amplia experiencia en 
+                el sector, dio inicio al proyecto impulsado por la vocación y el 
+                conocimiento adquirido durante años de trabajo en la minería 
+                artesanal y formal</p>
+            <p>Con el objetivo de operar bajo 
+                los estándares legales y técnicos requeridos, 
+                se inició el proceso de legalización de la operación, 
+                el cual se concretó en el año 2011. Desde entonces, 
+                la empresa ha consolidado una actividad minera responsable y sostenible.</p>
+            <p>Actualmente, Agrominera Muñoz se dedica a la extracción de oro, 
+                así como a la producción y comercialización de gravas y arenas utilizadas 
+                en el sector de la construcción y en diferentes proyectos productivos de la región.</p>
+            <p>Nuestro compromiso está basado en:</p>
+            <p>◆	Operaciones responsables y seguras.</p>
+            <p>◆	Cumplimiento normativo y ambiental.</p>
+            <P>◆	Calidad en nuestros productos y procesos.</p>
+            <p>◆	Aporte al desarrollo económico y social local.</p>
+            <p>◆	Protección y bienestar animal como parte de nuestro impacto positivo.</p>
+            <p>Agrominera Muñoz continúa avanzando con 
+                visión de futuro, sostenibilidad y crecimiento, fortaleciendo su 
+                presencia en el sector minero y contribuyendo al progreso 
+                de las comunidades con las que trabaja.</p>
+        </div>
+    </section>
+
+
+    <!-- Sección: Blog -->
+    <section class="blog-section fade-up">
+        <div class="container">
+            <h2 class="section-title">Imagenes</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="IMG/index/blog_01.webp" alt="nombre img">
+                    </div>
+                    <div class="blog-content">
+                        <h3></h3>
+                        <div class="exchange-rate">
+                            <span></span>
+                            <span class="rate"></span>
+                        </div>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="IMG/index/blog_02.webp" alt="nombre img">
+                    </div>
+                    <div class="blog-content">
+                        <h3></h3>
+                        <div class="exchange-rate">
+                            <span></span>
+                            <span class="rate"></span>
+                        </div>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="IMG/index/blog_03.webp" alt="nombre img">
+                    </div>
+                    <div class="blog-content">
+                        <h3></h3>
+                        <div class="exchange-rate">
+                            <span></span>
+                            <span class="rate"></span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="IMG/logo_mina.webp" alt="Logo" class="footer-logo-img">
+                    </div>
+                    <div class="footer-links">
+                        <p><a href="politica-privacidad.html">Política de Privacidad</a> | <a href="terminos-uso.html">Términos de Uso</a> |
+                        <p>Contacto: agromineramunoz@gmail.com</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="video-full.html" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">
+                <p>&copy; 2025 Agrominera Muñoz S.A.S Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--  MODAL DE ERROR -->
+    <div class="error-modal" id="mediaErrorModal" role="alertdialog" aria-labelledby="mediaErrorTitle" aria-hidden="true" style="display: none;">
+        <div class="error-modal-content">
+            <div class="error-modal-header">
+                <h3 id="mediaErrorTitle">
+                    <i class="fas fa-image"></i> Contenido no disponible
+                </h3>
+                <button id="closeMediaError" aria-label="Cerrar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="error-modal-body">
+                <p id="mediaErrorMessage">No se pudo cargar la imagen o video. Puede que no esté disponible temporalmente.</p>
+            </div>
+            <div class="error-modal-footer">
+                <button id="acceptMediaError" class="btn-accept">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+<!-- BOTÓN DEL CHATBOT -->
+    <button id="chatbotToggle" class="chatbot-toggle" aria-label="Abrir asistente">
+        <i class="fas fa-robot"></i>
+    </button>
+
+<!-- VENTANA DEL CHATBOT -->
+    <div class="chatbot-modal" id="chatbotModal" role="dialog" aria-labelledby="chatbotTitle" aria-hidden="true">
+        <div class="chatbot-header">
+            <h3 id="chatbotTitle">
+                <i class="fas fa-robot"></i> Asistente Virtual
+            </h3>
+            <button id="closeChatbot" aria-label="Cerrar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="chatbot-body-container">
+            <!-- Botones rápidos -->
+            <div class="quick-buttons">
+                <button onclick="document.getElementById('chatbotInput').value='Misión'; document.getElementById('sendChatbot').click();">Misión</button>
+                <button onclick="document.getElementById('chatbotInput').value='Vision'; document.getElementById('sendChatbot').click();">Vision</button>
+                <button onclick="document.getElementById('chatbotInput').value='Ubicacion'; document.getElementById('sendChatbot').click();">Ubicacion</button>
+                <button onclick="document.getElementById('chatbotInput').value='Contacto'; document.getElementById('sendChatbot').click();">Contacto</button>
+            </div>
+
+            <!-- Área de mensajes (aquí va todo: mensajes + escribiendo) -->
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot">¡Hola! 👋 Soy tu asistente virtual. ¿En qué puedo ayudarte?</div>
+                
+                <!--  INDICADOR DE ESCRITURA - DENTRO Y AL FINAL -->
+                <div id="typing" class="message bot typing-indicator" style="display: none;">
+                    Escribiendo...
+                </div>
+            </div>
+        </div>
+
+        <!-- Input fijo abajo -->
+        <div class="chatbot-footer">
+            <input type="text" id="chatbotInput" placeholder="Escribe tu pregunta..." aria-label="Pregunta al asistente">
+            <button id="sendChatbot" aria-label="Enviar">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="animaciones.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos de Uso</title>
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <link rel="stylesheet" href="terminos-uso.css">
+    <link rel="shortcut icon" href="IMG/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="terminos-uso-responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous">
+</head>
+<body>
+
+    <!-- Barra de navegación flotante, redondeada -->
+    <nav class="floating-nav" id="floatingNav">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <img src="IMG/logo_mina.webp" alt="Logo de la Empresa">
+            </div>
+
+            <!-- Menú de navegación -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropbtn">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-content">
+                        <li><a href="quienes-somos.html">Nuestra Historia</a></li>
+
+
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="labor-social.html" class=" labor-social">Labor Social</a></li>
+            </ul>
+
+            <!-- Redes sociales en desktop -->
+            <div class="nav-social">
+                <a href="video-full.html" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+
+     <!--  Búsqueda -->
+            <div class="nav-search">
+                <button id="searchToggle" class="search-icon" aria-label="Buscar">
+                    <i class="fas fa-search"></i>
+                </button>
+                <div class="search-box" id="searchBox">
+                    <div class="search-header">
+                        <button id="searchCloseMobile" class="search-back mobile-only" aria-label="Cerrar">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <input type="text" id="searchInput" placeholder="Buscar en el sitio...">
+                        <button id="searchCloseDesktop" class="search-close desktop-only" aria-label="Cerrar">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="search-results" id="searchResults"></div>
+                </div>
+            </div>
+
+             <!-- BOTÓN DE ACCESIBILIDAD EN LA BARRA -->
+           <div class="nav-accessibility">
+                <button id="accessibilityToggle" class="accessibility-icon" aria-label="Herramientas de accesibilidad">
+                    <i class="fas fa-universal-access"></i>
+                </button>
+                <div class="accessibility-panel" id="accessibilityPanel">
+                    <div class="panel-header">
+                        <h4><i class="fas fa-universal-access"></i> Accesibilidad</h4>
+                        <button id="closeAccessibility" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="panel-body">
+                        <button id="increaseText" class="access-btn"><i class="fas fa-text-height"></i> Aumentar texto</button>
+                        <button id="decreaseText" class="access-btn"><i class="fas fa-text-height"></i> Disminuir texto</button>
+                        <button id="highContrast" class="access-btn"><i class="fas fa-adjust"></i> Alto contraste</button>
+                        <button id="readingMode" class="access-btn"><i class="fas fa-book"></i> Modo lectura</button>
+                        <button id="resetAccessibility" class="access-btn"><i class="fas fa-undo"></i> Restablecer</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botón hamburguesa para móvil -->
+            <button class="hamburger" id="hamburger" aria-label="Menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Menú móvil deslizante -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-header">
+            <div class="mobile-logo">
+                <img src="IMG/logo_mina.webp" alt="Logo">
+            </div>
+            <button class="close-btn" id="closeMenu">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li class="mobile-dropdown">
+                <a href="#" class="mobile-dropbtn">Quiénes Somos <i class="fas fa-chevron-down"></i></a>
+                <ul class="mobile-submenu">
+                    <li><a href="quienes-somos.html">Nuestra Historia</a></li>
+
+                </ul>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="labor-social.html" class=" labor-social">Labor Social</a></li>
+        </ul>
+        <div class="mobile-social">
+            <a href="video-full.html"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Overlay para cerrar menú móvil -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Portada: Términos de Uso -->
+    <section class="terms-hero">
+        <div class="hero-content">
+            <h1>Términos de Uso</h1>
+            <p>Condiciones legales para el uso de nuestro sitio web, conforme a la legislación de Colombia.</p>
+        </div>
+    </section>
+
+    <!-- Sección: Contenido de los términos -->
+    <section class="terms-section fade-up">
+        <div class="container">
+            <h2 class="section-title">Términos y Condiciones de Uso</h2>
+            <div class="terms-content">
+                <p>Bienvenido al sitio web de <strong>Nombre de la Empresa</strong>, identificada con NIT 901.234.567-8, con domicilio en Av. Principal del Cerrejón, La Guajira, Colombia (en adelante, “la Empresa”). Al acceder y utilizar este sitio web, usted acepta cumplir con los siguientes Términos de Uso, regidos por la legislación de la República de Colombia.</p>
+
+                <h3>1. Objeto</h3>
+                <p>Estos Términos de Uso regulan el acceso y uso del sitio web <strong>www.empresa.com</strong>, incluyendo sus contenidos, servicios y funcionalidades. El uso del sitio implica la aceptación plena y sin reservas de estas condiciones.</p>
+
+                <h3>2. Aceptación de los Términos</h3>
+                <p>Al navegar por este sitio, usted declara ser mayor de edad y tener capacidad legal para contratar. Si no está de acuerdo con estos términos, debe abstenerse de usar el sitio.</p>
+
+                <h3>3. Modificaciones</h3>
+                <p>La Empresa se reserva el derecho de modificar estos Términos en cualquier momento. Las modificaciones entrarán en vigencia al ser publicadas en esta página. Se recomienda revisar periódicamente.</p>
+
+                <h3>4. Uso del Sitio</h3>
+                <p>Se autoriza el uso del sitio para fines informativos, personales y no comerciales. Queda prohibido:</p>
+                <ul>
+                    <li>Utilizar el sitio para fines ilegales o no autorizados.</li>
+                    <li>Alterar, copiar, distribuir, transmitir o explotar cualquier contenido sin autorización.</li>
+                    <li>Introducir virus, malware o cualquier código dañino.</li>
+                    <li>Realizar actividades que sobrecarguen los servidores o interrumpan el servicio.</li>
+                </ul>
+
+                <h3>5. Contenido del Sitio</h3>
+                <p>La Empresa proporciona información con fines divulgativos. No garantiza la exactitud, integridad o actualización constante de los contenidos. El uso de la información es bajo su propio riesgo.</p>
+
+                <h3>6. Propiedad Intelectual</h3>
+                <p>Todos los contenidos del sitio (textos, gráficos, logos, imágenes, videos, software) son propiedad de <strong>Nombre de la Empresa</strong> o de terceros licenciantes, y están protegidos por las leyes colombianas de propiedad intelectual (Ley 23 de 1982, Ley 527 de 1999).</p>
+                <p>Queda prohibida su reproducción, distribución o uso comercial sin autorización previa.</p>
+
+                <h3>7. Enlaces a Terceros</h3>
+                <p>El sitio puede contener enlaces a sitios web de terceros. La Empresa no asume responsabilidad por el contenido, políticas de privacidad o prácticas de estos sitios. El acceso a ellos es bajo su responsabilidad.</p>
+
+                <h3>8. Protección de Datos Personales</h3>
+                <p>El tratamiento de datos personales se realiza conforme a la <strong>Ley 1581 de 2012</strong> y el <strong>Decreto 1377 de 2013</strong>. Consulte nuestra <a href="politica-privacidad.html">Política de Privacidad</a> para más detalles.</p>
+
+                <h3>9. Limitación de Responsabilidad</h3>
+                <p>La Empresa no será responsable por daños directos, indirectos, especiales o consecuenciales derivados del uso del sitio, incluyendo pérdida de datos, interrupción del servicio o errores en el contenido.</p>
+
+                <h3>10. Ley Aplicable y Jurisdicción</h3>
+                <p>Estos Términos se rigen por las leyes de la República de Colombia. Para cualquier controversia derivada del uso del sitio, las partes se someten a la jurisdicción de los tribunales de Bogotá, D.C., sin perjuicio del derecho del consumidor a acudir a la Superintendencia de Industria y Comercio (SIC) según el <strong>Estatuto del Consumidor (Ley 1480 de 2011)</strong>.</p>
+
+                <h3>11. Contacto</h3>
+                <p>Para preguntas sobre estos Términos de Uso, contáctenos a:<br>
+                <a >agromineramunoz@gmail.com </a><br>
+                Dirección: Av. Principal del Cerrejón, La Guajira, Colombia</p>
+
+                <p><strong>Última actualización:</strong> 5 de abril de 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <img src="IMG/logo_mina.webp" alt="Logo" class="footer-logo-img">
+                    </div>
+                    <div class="footer-links">
+                        <p><a href="politica-privacidad.html">Política de Privacidad</a> | <a href="terminos-uso.html" class="active">Términos de Uso</a> |
+                        <p>Contacto: <a>agromineramunoz@gmail.com</a></p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="video-full.html" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright">
+            <div class="container">
+                <p>&copy; 2025 Agrominera Muñoz S.A.S Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+            <!--  MODAL DE ERROR -->
+    <div class="error-modal" id="mediaErrorModal" role="alertdialog" aria-labelledby="mediaErrorTitle" aria-hidden="true" style="display: none;">
+        <div class="error-modal-content">
+            <div class="error-modal-header">
+                <h3 id="mediaErrorTitle">
+                    <i class="fas fa-image"></i> Contenido no disponible
+                </h3>
+                <button id="closeMediaError" aria-label="Cerrar">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="error-modal-body">
+                <p id="mediaErrorMessage">No se pudo cargar la imagen o video. Puede que no esté disponible temporalmente.</p>
+            </div>
+            <div class="error-modal-footer">
+                <button id="acceptMediaError" class="btn-accept">Aceptar</button>
+            </div>
+        </div>
+    </div>
+
+<!-- BOTÓN DEL CHATBOT -->
+    <button id="chatbotToggle" class="chatbot-toggle" aria-label="Abrir asistente">
+        <i class="fas fa-robot"></i>
+    </button>
+
+<!-- VENTANA DEL CHATBOT -->
+    <div class="chatbot-modal" id="chatbotModal" role="dialog" aria-labelledby="chatbotTitle" aria-hidden="true">
+        <div class="chatbot-header">
+            <h3 id="chatbotTitle">
+                <i class="fas fa-robot"></i> Asistente Virtual
+            </h3>
+            <button id="closeChatbot" aria-label="Cerrar">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <div class="chatbot-body-container">
+            <!-- Botones rápidos -->
+            <div class="quick-buttons">
+                <button onclick="document.getElementById('chatbotInput').value='Misión'; document.getElementById('sendChatbot').click();">Misión</button>
+                <button onclick="document.getElementById('chatbotInput').value='Vision'; document.getElementById('sendChatbot').click();">Vision</button>
+                <button onclick="document.getElementById('chatbotInput').value='Ubicacion'; document.getElementById('sendChatbot').click();">Ubicacion</button>
+                <button onclick="document.getElementById('chatbotInput').value='Contacto'; document.getElementById('sendChatbot').click();">Contacto</button>
+            </div>
+
+            <!-- Área de mensajes (aquí va todo: mensajes + escribiendo) -->
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot">¡Hola! 👋 Soy tu asistente virtual. ¿En qué puedo ayudarte?</div>
+                
+                <!--  INDICADOR DE ESCRITURA - DENTRO Y AL FINAL -->
+                <div id="typing" class="message bot typing-indicator" style="display: none;">
+                    Escribiendo...
+                </div>
+            </div>
+        </div>
+
+        <!-- Input fijo abajo -->
+        <div class="chatbot-footer">
+            <input type="text" id="chatbotInput" placeholder="Escribe tu pregunta..." aria-label="Pregunta al asistente">
+            <button id="sendChatbot" aria-label="Enviar">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="terminos-uso.js"></script>
+    <script src="animaciones.js"></script>
+</body>
+</html>
